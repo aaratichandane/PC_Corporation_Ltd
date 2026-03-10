@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – P & C CORPORATION LLP</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">P&C</span>
+      <span>P & C CORPORATION LLP</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" type="button">☰ Menu</button>
+
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Contact & Enquiry</h2>
+        <p class="muted">Send your requirement — we respond quickly.</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- Form -->
+      <div class="col-6">
+        <div class="form">
+          <div class="field">
+            <label>Your Name</label>
+            <input placeholder="Full Name" required />
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" placeholder="name@example.com" required />
+          </div>
+          <div class="field">
+            <label>Phone</label>
+            <input placeholder="+91 XXXXX XXXXX" />
+          </div>
+          <div class="field">
+            <label>Requirement</label>
+            <textarea placeholder="Example: FRP Manhole cover 600x600 quantity 100, delivery Pune..."></textarea>
+          </div>
+
+          <button class="btn btn-primary" type="button">Send Enquiry</button>
+
+          <p class="muted" style="margin:10px 0 0;font-size:.92rem">
+            Note: This form is front-end only. If you want it to send emails/WhatsApp automatically, tell me and I’ll add backend integration.
+          </p>
+        </div>
+      </div>
+
+      <!-- Address + Map -->
+      <div class="col-6">
+        <div class="stat" style="margin-bottom:16px">
+          <div class="num">Office Address</div>
+          <div class="label">
+            Floor No.: 19TH<br>
+            Building: Himalaya Apartment<br>
+            Building/Flat: L Wing, Flat No. 1911<br>
+            Road: Suyog Colony Road<br>
+            Landmark: Krupa Engineering and Services<br>
+            Locality: Rahatani<br>
+            City: Pimpri Chinchwad, Pune<br>
+            State: Maharashtra – 411017
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe
+            src="https://maps.google.com/maps?q=Himalaya%20Apartment%20L%20Wing%20Flat%201911%20Suyog%20Colony%20Road%20Rahatani%20Pimpri%20Chinchwad%20Pune%20411017&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
+      <strong>P & C CORPORATION LLP</strong>
+      <small>© 2026 • Infrastructure & Utility Products • Pune (411017)</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  btn?.addEventListener('click', ()=> nav.classList.toggle('open'));
+</script>
+
+</body>
+</html>

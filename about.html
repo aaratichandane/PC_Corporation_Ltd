@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About – P & C CORPORATION LLP</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">P&C</span>
+      <span>P & C CORPORATION LLP</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" type="button">☰ Menu</button>
+
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+    <div>
+        <h2>About P & C CORPORATION LLP</h2>
+        <p>
+            P & C CORPORATION LLP is engaged in manufacturing and supplying high-performance FRP Manhole Covers & Gratings
+            designed for modern infrastructure and construction requirements.
+            Our products are lightweight, high load-bearing, corrosion-resistant and engineered for long service life.
+        </p>
+    
+        <p>
+            With increasing demand for durable alternatives to Cast Iron and Cement covers, FRP products are becoming the
+            preferred choice across housing, commercial, industrial and municipal sectors.
+            Our covers offer zero scrap value, superior abrasion resistance and anti-slip surface, making them safe and
+            theft-resistant.
+        </p>
+    </div>
+    </div>
+
+    <div class="grid">
+      <div class="stat col-6">
+        <div class="num">What We Do</div>
+        <div class="label">We manufacture manhole covers, gratings and RCC hume pipes, and also distribute PVC, CI and DI products for infrastructure projects.</div>
+      </div>
+
+      <div class="stat col-6">
+        <div class="num">Our Focus</div>
+        <div class="label">Durability • compliance • timely delivery • bulk supply for contractors, municipal and industrial requirements.</div>
+      </div>
+
+      <div class="stat col-12">
+        <div class="num">Why Buyers Choose Us</div>
+        <div class="label">Wide product range, project-grade quality, and one-stop procurement support.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
+      <strong>P & C CORPORATION LLP</strong>
+      <small>© 2026 • Infrastructure & Utility Products</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  btn?.addEventListener('click', ()=> nav.classList.toggle('open'));
+</script>
+
+</body>
+</html>
